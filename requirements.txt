@@ -1,5 +1,6 @@
 streamlit
+openai
+numpy
 pypdf
-requests
-beautifulsoup4
-groq
+python-docx
+python-pptx
